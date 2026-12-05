@@ -25,51 +25,51 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@cloudflare/workerd-darwin-64@npm:1.20261123.1":
-  version: 1.20261123.1
-  resolution: "@cloudflare/workerd-darwin-64@npm:1.20261123.1"
+"@cloudflare/workerd-darwin-64@npm:1.20261129.1":
+  version: 1.20261129.1
+  resolution: "@cloudflare/workerd-darwin-64@npm:1.20261129.1"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@cloudflare/workerd-darwin-arm64@npm:1.20261123.1":
-  version: 1.20261123.1
-  resolution: "@cloudflare/workerd-darwin-arm64@npm:1.20261123.1"
+"@cloudflare/workerd-darwin-arm64@npm:1.20261129.1":
+  version: 1.20261129.1
+  resolution: "@cloudflare/workerd-darwin-arm64@npm:1.20261129.1"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@cloudflare/workerd-linux-64@npm:1.20261123.1":
-  version: 1.20261123.1
-  resolution: "@cloudflare/workerd-linux-64@npm:1.20261123.1"
+"@cloudflare/workerd-linux-64@npm:1.20261129.1":
+  version: 1.20261129.1
+  resolution: "@cloudflare/workerd-linux-64@npm:1.20261129.1"
   conditions: os=linux & cpu=x64
   languageName: node
   linkType: hard
 
-"@cloudflare/workerd-linux-arm64@npm:1.20261123.1":
-  version: 1.20261123.1
-  resolution: "@cloudflare/workerd-linux-arm64@npm:1.20261123.1"
+"@cloudflare/workerd-linux-arm64@npm:1.20261129.1":
+  version: 1.20261129.1
+  resolution: "@cloudflare/workerd-linux-arm64@npm:1.20261129.1"
   conditions: os=linux & cpu=arm64
   languageName: node
   linkType: hard
 
-"@cloudflare/workerd-windows-64@npm:1.20261123.1":
-  version: 1.20261123.1
-  resolution: "@cloudflare/workerd-windows-64@npm:1.20261123.1"
+"@cloudflare/workerd-windows-64@npm:1.20261129.1":
+  version: 1.20261129.1
+  resolution: "@cloudflare/workerd-windows-64@npm:1.20261129.1"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
 
-"@cloudflare/workers-types@npm:5.20261125.1":
-  version: 5.20261125.1
-  resolution: "@cloudflare/workers-types@npm:5.20261125.1"
-  checksum: 10/abc754342732a415b8b7a8304d99ee56354f517a7aff00ac251d2c34e2368e8cb12a54901421cc19b0a3220b2db5692ab118b02ef8fe6e2b28057698bace3eb7
+"@cloudflare/workers-types@npm:5.20261201.1":
+  version: 5.20261201.1
+  resolution: "@cloudflare/workers-types@npm:5.20261201.1"
+  checksum: 10/36d9f16f88f97d33f89da0ceb8e825c545b83c96440aba6ff0902f4bf0982e978b0bef7f8ac24208c113409cb6349717a0e15a9da02095b7483589722852556d
   languageName: node
   linkType: hard
 
-"@cloudflare/workers-utils@npm:0.57.0":
-  version: 0.57.0
-  resolution: "@cloudflare/workers-utils@npm:0.57.0"
+"@cloudflare/workers-utils@npm:0.60.0":
+  version: 0.60.0
+  resolution: "@cloudflare/workers-utils@npm:0.60.0"
   dependencies:
     "@cspotcode/source-map-support": "npm:0.8.1"
     chalk: "npm:5.3.0"
@@ -80,7 +80,7 @@ __metadata:
   peerDependenciesMeta:
     vitest:
       optional: true
-  checksum: 10/00e36686418536d78a3fb2bc44f2e348af7366177810569523e3e1745ef3353123005f079ecc4f2ea141483624fd415d389f6e0165864c8f38f42a3b8278268d
+  checksum: 10/c19cf5368095af6b12ec3606a82063f1a4e762183e860748c4da959ef54c7414d06c6fd6d898b7a102d5ec7590f9a3fde06049ef1ff77651c9e445be957731da
   languageName: node
   linkType: hard
 
@@ -562,135 +562,135 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-android-arm-eabi@npm:0.80.0":
-  version: 0.80.0
-  resolution: "@oxfmt/binding-android-arm-eabi@npm:0.80.0"
+"@oxfmt/binding-android-arm-eabi@npm:0.81.0":
+  version: 0.81.0
+  resolution: "@oxfmt/binding-android-arm-eabi@npm:0.81.0"
   conditions: os=android & cpu=arm
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-android-arm64@npm:0.80.0":
-  version: 0.80.0
-  resolution: "@oxfmt/binding-android-arm64@npm:0.80.0"
+"@oxfmt/binding-android-arm64@npm:0.81.0":
+  version: 0.81.0
+  resolution: "@oxfmt/binding-android-arm64@npm:0.81.0"
   conditions: os=android & cpu=arm64
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-darwin-arm64@npm:0.80.0":
-  version: 0.80.0
-  resolution: "@oxfmt/binding-darwin-arm64@npm:0.80.0"
+"@oxfmt/binding-darwin-arm64@npm:0.81.0":
+  version: 0.81.0
+  resolution: "@oxfmt/binding-darwin-arm64@npm:0.81.0"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-darwin-x64@npm:0.80.0":
-  version: 0.80.0
-  resolution: "@oxfmt/binding-darwin-x64@npm:0.80.0"
+"@oxfmt/binding-darwin-x64@npm:0.81.0":
+  version: 0.81.0
+  resolution: "@oxfmt/binding-darwin-x64@npm:0.81.0"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-freebsd-x64@npm:0.80.0":
-  version: 0.80.0
-  resolution: "@oxfmt/binding-freebsd-x64@npm:0.80.0"
+"@oxfmt/binding-freebsd-x64@npm:0.81.0":
+  version: 0.81.0
+  resolution: "@oxfmt/binding-freebsd-x64@npm:0.81.0"
   conditions: os=freebsd & cpu=x64
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-linux-arm-gnueabihf@npm:0.80.0":
-  version: 0.80.0
-  resolution: "@oxfmt/binding-linux-arm-gnueabihf@npm:0.80.0"
+"@oxfmt/binding-linux-arm-gnueabihf@npm:0.81.0":
+  version: 0.81.0
+  resolution: "@oxfmt/binding-linux-arm-gnueabihf@npm:0.81.0"
   conditions: os=linux & cpu=arm
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-linux-arm-musleabihf@npm:0.80.0":
-  version: 0.80.0
-  resolution: "@oxfmt/binding-linux-arm-musleabihf@npm:0.80.0"
+"@oxfmt/binding-linux-arm-musleabihf@npm:0.81.0":
+  version: 0.81.0
+  resolution: "@oxfmt/binding-linux-arm-musleabihf@npm:0.81.0"
   conditions: os=linux & cpu=arm
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-linux-arm64-gnu@npm:0.80.0":
-  version: 0.80.0
-  resolution: "@oxfmt/binding-linux-arm64-gnu@npm:0.80.0"
+"@oxfmt/binding-linux-arm64-gnu@npm:0.81.0":
+  version: 0.81.0
+  resolution: "@oxfmt/binding-linux-arm64-gnu@npm:0.81.0"
   conditions: os=linux & cpu=arm64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-linux-arm64-musl@npm:0.80.0":
-  version: 0.80.0
-  resolution: "@oxfmt/binding-linux-arm64-musl@npm:0.80.0"
+"@oxfmt/binding-linux-arm64-musl@npm:0.81.0":
+  version: 0.81.0
+  resolution: "@oxfmt/binding-linux-arm64-musl@npm:0.81.0"
   conditions: os=linux & cpu=arm64 & libc=musl
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-linux-ppc64-gnu@npm:0.80.0":
-  version: 0.80.0
-  resolution: "@oxfmt/binding-linux-ppc64-gnu@npm:0.80.0"
+"@oxfmt/binding-linux-ppc64-gnu@npm:0.81.0":
+  version: 0.81.0
+  resolution: "@oxfmt/binding-linux-ppc64-gnu@npm:0.81.0"
   conditions: os=linux & cpu=ppc64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-linux-riscv64-gnu@npm:0.80.0":
-  version: 0.80.0
-  resolution: "@oxfmt/binding-linux-riscv64-gnu@npm:0.80.0"
+"@oxfmt/binding-linux-riscv64-gnu@npm:0.81.0":
+  version: 0.81.0
+  resolution: "@oxfmt/binding-linux-riscv64-gnu@npm:0.81.0"
   conditions: os=linux & cpu=riscv64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-linux-riscv64-musl@npm:0.80.0":
-  version: 0.80.0
-  resolution: "@oxfmt/binding-linux-riscv64-musl@npm:0.80.0"
+"@oxfmt/binding-linux-riscv64-musl@npm:0.81.0":
+  version: 0.81.0
+  resolution: "@oxfmt/binding-linux-riscv64-musl@npm:0.81.0"
   conditions: os=linux & cpu=riscv64 & libc=musl
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-linux-s390x-gnu@npm:0.80.0":
-  version: 0.80.0
-  resolution: "@oxfmt/binding-linux-s390x-gnu@npm:0.80.0"
+"@oxfmt/binding-linux-s390x-gnu@npm:0.81.0":
+  version: 0.81.0
+  resolution: "@oxfmt/binding-linux-s390x-gnu@npm:0.81.0"
   conditions: os=linux & cpu=s390x & libc=glibc
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-linux-x64-gnu@npm:0.80.0":
-  version: 0.80.0
-  resolution: "@oxfmt/binding-linux-x64-gnu@npm:0.80.0"
+"@oxfmt/binding-linux-x64-gnu@npm:0.81.0":
+  version: 0.81.0
+  resolution: "@oxfmt/binding-linux-x64-gnu@npm:0.81.0"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-linux-x64-musl@npm:0.80.0":
-  version: 0.80.0
-  resolution: "@oxfmt/binding-linux-x64-musl@npm:0.80.0"
+"@oxfmt/binding-linux-x64-musl@npm:0.81.0":
+  version: 0.81.0
+  resolution: "@oxfmt/binding-linux-x64-musl@npm:0.81.0"
   conditions: os=linux & cpu=x64 & libc=musl
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-openharmony-arm64@npm:0.80.0":
-  version: 0.80.0
-  resolution: "@oxfmt/binding-openharmony-arm64@npm:0.80.0"
+"@oxfmt/binding-openharmony-arm64@npm:0.81.0":
+  version: 0.81.0
+  resolution: "@oxfmt/binding-openharmony-arm64@npm:0.81.0"
   conditions: os=openharmony & cpu=arm64
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-win32-arm64-msvc@npm:0.80.0":
-  version: 0.80.0
-  resolution: "@oxfmt/binding-win32-arm64-msvc@npm:0.80.0"
+"@oxfmt/binding-win32-arm64-msvc@npm:0.81.0":
+  version: 0.81.0
+  resolution: "@oxfmt/binding-win32-arm64-msvc@npm:0.81.0"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-win32-ia32-msvc@npm:0.80.0":
-  version: 0.80.0
-  resolution: "@oxfmt/binding-win32-ia32-msvc@npm:0.80.0"
+"@oxfmt/binding-win32-ia32-msvc@npm:0.81.0":
+  version: 0.81.0
+  resolution: "@oxfmt/binding-win32-ia32-msvc@npm:0.81.0"
   conditions: os=win32 & cpu=ia32
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-win32-x64-msvc@npm:0.80.0":
-  version: 0.80.0
-  resolution: "@oxfmt/binding-win32-x64-msvc@npm:0.80.0"
+"@oxfmt/binding-win32-x64-msvc@npm:0.81.0":
+  version: 0.81.0
+  resolution: "@oxfmt/binding-win32-x64-msvc@npm:0.81.0"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
@@ -980,12 +980,12 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "cdn@workspace:."
   dependencies:
-    "@cloudflare/workers-types": "npm:5.20261125.1"
-    hono: "npm:^4.13.22"
+    "@cloudflare/workers-types": "npm:5.20261201.1"
+    hono: "npm:^4.13.23"
     nanoid: "npm:^6.0.2"
-    oxfmt: "npm:0.80.0"
+    oxfmt: "npm:0.81.0"
     typescript: "npm:7.0.2"
-    wrangler: "npm:4.168.0"
+    wrangler: "npm:4.170.0"
   languageName: unknown
   linkType: soft
 
@@ -1370,7 +1370,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"hono@npm:^4.13.22":
+"hono@npm:^4.13.23":
   version: 4.13.23
   resolution: "hono@npm:4.13.23"
   checksum: 10/70ed92d48f651450e151fc2bfd67a0ba70bccff77e874cb6bf0bd528a9b74b62e3cc3b7a9fb1e2a8e18f058f9ebf2f953f6bebee2f43c2b18529836cf8465f80
@@ -1423,14 +1423,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"miniflare@npm:5.20261123.1-beta":
-  version: 5.20261123.1-beta
-  resolution: "miniflare@npm:5.20261123.1-beta"
+"miniflare@npm:5.20261129.0-beta":
+  version: 5.20261129.0-beta
+  resolution: "miniflare@npm:5.20261129.0-beta"
   dependencies:
     "@cspotcode/source-map-support": "npm:0.8.1"
     sharp: "npm:0.35.5"
     undici: "npm:7.30.2"
-    workerd: "npm:1.20261123.1"
+    workerd: "npm:1.20261129.1"
     ws: "npm:8.21.0"
     youch: "npm:4.1.0-beta.10"
   peerDependencies:
@@ -1438,7 +1438,7 @@ __metadata:
   peerDependenciesMeta:
     kerberos:
       optional: true
-  checksum: 10/7536554e69dadd9614986b8f6c2824913899ce2977f0f52f226595b49b6d0b253ca99501d652fadfeaa38f0c209eef732382bf7bdbbedddace85d4d067a5e691
+  checksum: 10/73ddc29b74d4aa098bdc49a2479c2088cecfd5f319e1144baf5431b930f49c736b1b53d58b45c1aff920832a612f8ff6a856ae05b20672c578590a51ffa2a6ae
   languageName: node
   linkType: hard
 
@@ -1526,29 +1526,29 @@ __metadata:
   languageName: node
   linkType: hard
 
-"oxfmt@npm:0.80.0":
-  version: 0.80.0
-  resolution: "oxfmt@npm:0.80.0"
+"oxfmt@npm:0.81.0":
+  version: 0.81.0
+  resolution: "oxfmt@npm:0.81.0"
   dependencies:
-    "@oxfmt/binding-android-arm-eabi": "npm:0.80.0"
-    "@oxfmt/binding-android-arm64": "npm:0.80.0"
-    "@oxfmt/binding-darwin-arm64": "npm:0.80.0"
-    "@oxfmt/binding-darwin-x64": "npm:0.80.0"
-    "@oxfmt/binding-freebsd-x64": "npm:0.80.0"
-    "@oxfmt/binding-linux-arm-gnueabihf": "npm:0.80.0"
-    "@oxfmt/binding-linux-arm-musleabihf": "npm:0.80.0"
-    "@oxfmt/binding-linux-arm64-gnu": "npm:0.80.0"
-    "@oxfmt/binding-linux-arm64-musl": "npm:0.80.0"
-    "@oxfmt/binding-linux-ppc64-gnu": "npm:0.80.0"
-    "@oxfmt/binding-linux-riscv64-gnu": "npm:0.80.0"
-    "@oxfmt/binding-linux-riscv64-musl": "npm:0.80.0"
-    "@oxfmt/binding-linux-s390x-gnu": "npm:0.80.0"
-    "@oxfmt/binding-linux-x64-gnu": "npm:0.80.0"
-    "@oxfmt/binding-linux-x64-musl": "npm:0.80.0"
-    "@oxfmt/binding-openharmony-arm64": "npm:0.80.0"
-    "@oxfmt/binding-win32-arm64-msvc": "npm:0.80.0"
-    "@oxfmt/binding-win32-ia32-msvc": "npm:0.80.0"
-    "@oxfmt/binding-win32-x64-msvc": "npm:0.80.0"
+    "@oxfmt/binding-android-arm-eabi": "npm:0.81.0"
+    "@oxfmt/binding-android-arm64": "npm:0.81.0"
+    "@oxfmt/binding-darwin-arm64": "npm:0.81.0"
+    "@oxfmt/binding-darwin-x64": "npm:0.81.0"
+    "@oxfmt/binding-freebsd-x64": "npm:0.81.0"
+    "@oxfmt/binding-linux-arm-gnueabihf": "npm:0.81.0"
+    "@oxfmt/binding-linux-arm-musleabihf": "npm:0.81.0"
+    "@oxfmt/binding-linux-arm64-gnu": "npm:0.81.0"
+    "@oxfmt/binding-linux-arm64-musl": "npm:0.81.0"
+    "@oxfmt/binding-linux-ppc64-gnu": "npm:0.81.0"
+    "@oxfmt/binding-linux-riscv64-gnu": "npm:0.81.0"
+    "@oxfmt/binding-linux-riscv64-musl": "npm:0.81.0"
+    "@oxfmt/binding-linux-s390x-gnu": "npm:0.81.0"
+    "@oxfmt/binding-linux-x64-gnu": "npm:0.81.0"
+    "@oxfmt/binding-linux-x64-musl": "npm:0.81.0"
+    "@oxfmt/binding-openharmony-arm64": "npm:0.81.0"
+    "@oxfmt/binding-win32-arm64-msvc": "npm:0.81.0"
+    "@oxfmt/binding-win32-ia32-msvc": "npm:0.81.0"
+    "@oxfmt/binding-win32-x64-msvc": "npm:0.81.0"
     tinypool: "npm:2.2.0"
   peerDependencies:
     "@astrojs/compiler-rs": ^0.5.0
@@ -1602,7 +1602,7 @@ __metadata:
       optional: true
   bin:
     oxfmt: bin/oxfmt
-  checksum: 10/d1dec26df467409c4f0d7c556a75e90753f02938a7ddd49189d547f5e4086f9e337b80a6ee6f127a430795e21cea0fbaac235dd0c77a713f9ab1bb4ed5c0d995
+  checksum: 10/5259d48408d77ead68fb2aaf9456a3f970dfc0ddebb5480bc2533d201b10bfb2e1c787c17867c1e5a7b224a8e3702b41608ca3bdcf9566c32491c5c589681a13
   languageName: node
   linkType: hard
 
@@ -1998,15 +1998,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"workerd@npm:1.20261123.1":
-  version: 1.20261123.1
-  resolution: "workerd@npm:1.20261123.1"
+"workerd@npm:1.20261129.1":
+  version: 1.20261129.1
+  resolution: "workerd@npm:1.20261129.1"
   dependencies:
-    "@cloudflare/workerd-darwin-64": "npm:1.20261123.1"
-    "@cloudflare/workerd-darwin-arm64": "npm:1.20261123.1"
-    "@cloudflare/workerd-linux-64": "npm:1.20261123.1"
-    "@cloudflare/workerd-linux-arm64": "npm:1.20261123.1"
-    "@cloudflare/workerd-windows-64": "npm:1.20261123.1"
+    "@cloudflare/workerd-darwin-64": "npm:1.20261129.1"
+    "@cloudflare/workerd-darwin-arm64": "npm:1.20261129.1"
+    "@cloudflare/workerd-linux-64": "npm:1.20261129.1"
+    "@cloudflare/workerd-linux-arm64": "npm:1.20261129.1"
+    "@cloudflare/workerd-windows-64": "npm:1.20261129.1"
   dependenciesMeta:
     "@cloudflare/workerd-darwin-64":
       optional: true
@@ -2020,30 +2020,30 @@ __metadata:
       optional: true
   bin:
     workerd: bin/workerd
-  checksum: 10/1cdd405dc12266b9361058081cfb1ef0ebecbcbb47e6fd0d6cd4cc7f7ed3112da8c0a7f238f8c90377e5fd0828390b3dc7b76121505370fd0e51c378f043851e
+  checksum: 10/0ec9f36b21157abad3689bf68b680b74d2d1fc0981b88838a749baed6af237264bcf2f1aa80d628a48b1d864b4d5b257730d94d7fd7607fba40d15690833e13e
   languageName: node
   linkType: hard
 
-"wrangler@npm:4.168.0":
-  version: 4.168.0
-  resolution: "wrangler@npm:4.168.0"
+"wrangler@npm:4.170.0":
+  version: 4.170.0
+  resolution: "wrangler@npm:4.170.0"
   dependencies:
     "@cloudflare/kv-asset-handler": "npm:0.5.1"
     "@cloudflare/unenv-preset": "npm:2.16.2"
-    "@cloudflare/workers-utils": "npm:0.57.0"
+    "@cloudflare/workers-utils": "npm:0.60.0"
     "@cspotcode/source-map-support": "npm:0.8.1"
     "@types/yargs": "npm:17.0.24"
     cloudflare: "npm:5.2.0"
     devtools-protocol: "npm:0.0.1182435"
     esbuild: "npm:0.28.2"
     fsevents: "npm:2.3.3"
-    miniflare: "npm:5.20261123.1-beta"
+    miniflare: "npm:5.20261129.0-beta"
     path-to-regexp: "npm:6.3.0"
     undici: "npm:7.30.2"
     unenv: "npm:2.0.0-rc.24"
-    workerd: "npm:1.20261123.1"
+    workerd: "npm:1.20261129.1"
   peerDependencies:
-    "@cloudflare/workers-types": ^5.20261123.1
+    "@cloudflare/workers-types": ^5.20261129.1
   dependenciesMeta:
     fsevents:
       optional: true
@@ -2054,7 +2054,7 @@ __metadata:
     cf-wrangler: bin/cf-wrangler.js
     wrangler: bin/wrangler.js
     wrangler2: bin/wrangler.js
-  checksum: 10/3a31cb9b06224d00b16fcbe64a26103682d20512355e83974a6e65fcaec1ecc1f95d1a4bfbd9a833091fb15cd695bb3c417b41852d9da5020f2fee1c963be680
+  checksum: 10/f56cc62f7454b761d394ec147bad7d78897ddefb00abeaa5e81f4068815be2083a4b65eef421cd55f7bf7a999705db64987bfb07f256d6a3b6e843229a126b3a
   languageName: node
   linkType: hard
 
