@@ -67,6 +67,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@cloudflare/workers-types@npm:5.20261208.1":
+  version: 5.20261208.1
+  resolution: "@cloudflare/workers-types@npm:5.20261208.1"
+  checksum: 10/94a5921a09ad86680f9006728ca0f605cbc584fee7e739c5e82f0a4fbe986259bda2feea35eb296659d2b2f35d116f7c378cb473bda63741f06854d076a091d6
+  languageName: node
+  linkType: hard
+
 "@cloudflare/workers-utils@npm:0.63.0":
   version: 0.63.0
   resolution: "@cloudflare/workers-utils@npm:0.63.0"
@@ -989,7 +996,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "cdn@workspace:."
   dependencies:
-    "@cloudflare/workers-types": "npm:5.20261207.1"
+    "@cloudflare/workers-types": "npm:5.20261208.1"
     hono: "npm:^4.13.24"
     nanoid: "npm:^6.0.2"
     oxfmt: "npm:0.82.0"
