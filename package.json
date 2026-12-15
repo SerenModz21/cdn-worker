@@ -10,7 +10,7 @@
 		"format": "oxfmt"
 	},
 	"dependencies": {
-		"hono": "^4.13.24",
+		"hono": "^5.0.2",
 		"nanoid": "^6.0.2"
 	},
 	"devDependencies": {
