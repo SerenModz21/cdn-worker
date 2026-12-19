@@ -10,12 +10,12 @@
 		"format": "oxfmt"
 	},
 	"dependencies": {
-		"hono": "^5.0.2",
+		"hono": "^5.0.3",
 		"nanoid": "^6.0.2"
 	},
 	"devDependencies": {
-		"@cloudflare/workers-types": "5.20261209.1",
-		"oxfmt": "0.82.0",
+		"@cloudflare/workers-types": "5.20261214.1",
+		"oxfmt": "0.83.0",
 		"typescript": "7.0.2",
 		"wrangler": "4.173.1"
 	},
