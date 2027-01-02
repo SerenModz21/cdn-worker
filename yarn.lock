@@ -927,7 +927,7 @@ __metadata:
   resolution: "cdn@workspace:."
   dependencies:
     "@cloudflare/workers-types": "npm:5.20261227.1"
-    hono: "npm:^5.0.6"
+    hono: "npm:^5.0.7"
     nanoid: "npm:^6.0.2"
     oxfmt: "npm:0.85.0"
     typescript: "npm:7.1.2"
@@ -1118,10 +1118,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"hono@npm:^5.0.6":
-  version: 5.0.7
-  resolution: "hono@npm:5.0.7"
-  checksum: 10/a870bca6bd207a611c2355aa6e98d718bc85b38ea28cd009feee7f263ce7a0d16bcb0ee31994746c0b99ddd97dfe99ccdee98d5c7e13ba60f0ce8ac925694687
+"hono@npm:^5.0.7":
+  version: 5.0.8
+  resolution: "hono@npm:5.0.8"
+  checksum: 10/170b3df3ce958e1991a8ad84634e46ea7587352b982093b03c22e4405173f33343813b858f5db1fa95e8784146bbf1d82a568b0f54b43e7e670868e28cd6a0b8
   languageName: node
   linkType: hard
 
